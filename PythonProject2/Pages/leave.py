@@ -21,10 +21,10 @@ class LeavePage:
             EC.presence_of_element_located((By.XPATH, "//label[text()='From Date']/following::input[1]"))
         ).click()
 
-        # Select From Date
+        # Select From Date - below share the select dates
         self.driver.find_element(By.XPATH, "//label[text()='From Date']/following::input[1]").send_keys("2024-12-20")
 
-        # Select To Date
+        # Select To Date - below share the select dates
         self.driver.find_element(By.XPATH, "//label[text()='To Date']/following::input[1]").send_keys("2024-12-21")
 
         # Select Leave Type
